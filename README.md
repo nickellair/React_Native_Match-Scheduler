@@ -1,54 +1,56 @@
-# Fantasy Match Scheduling App
+<h1 align="center">ReactNative_Match_Scheduler</h1>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+<p align="center">
+  <b>Schedule fantasy matches by day and time slot.</b><br>
+  A React Native and Expo app that keeps your schedule between launches.
+</p>
 
-## Description
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Complete-2E7D32?style=for-the-badge" alt="Status: complete">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License: MIT"></a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React%20Native-0.72-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native 0.72">
+  <img src="https://img.shields.io/badge/Expo-SDK%2049-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo SDK 49">
+  <img src="https://img.shields.io/badge/Redux%20Toolkit-2-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit 2">
+  <img src="https://img.shields.io/badge/redux--persist-6-593D88?style=for-the-badge" alt="redux-persist 6">
+</p>
 
-This application allows users to manage fantasy match schedules, enabling them to create, edit, delete, and view match timings and participants for various days.
+---
 
-## Features
+## What this is
 
-### Functionality
+A mobile app for planning fantasy match schedules.
 
-- Select specific days for match scheduling from a calendar.
-- Select different time slots for selected days.
-- View, delete, add match slots.
+- **Pick days** from a calendar.
+- **Pick time slots** for each selected day.
+- **Review the schedule** at a glance, and add or remove slots.
 
-### Data Persistence
+## How it works
 
-- Persistent storage for data between app launches with redux-persist.
+- **State:** Redux Toolkit, with a single schedule slice.
+- **Persistence:** redux-persist saves the schedule to AsyncStorage, so it survives
+  restarts.
+- **Dates:** react-native-calendars for the picker and date-fns for date handling.
 
-### Data Management
+## Getting started
 
-- Uses Redux for state management.
-
-### Technologies Used
-
-- React Native
-- Redux
-- Redux Toolkit
-- React Navigation
-- Date-fns
-- Async Storage
-- Expo
-
-## Getting Started
-
-To run this project locally, follow these steps:
-
-### Installation
-
-1. Clone the repository.
-2. Navigate to the project directory.
-
-### Installation
-
-Make sure you have Node.js and npm or Yarn installed on your machine.
+You need Node and the [Expo Go](https://expo.dev/go) app, or an Android or iOS simulator.
 
 ```bash
-# Install dependencies
-npm install   # or use yarn install
-
-# Start the application
-npx expo start
+npm install
+npx expo start   # then scan the QR code with Expo Go, or press a / i for a simulator
 ```
+
+## Repository layout
+
+| Path | What it is |
+| ---- | ---------- |
+| [`src/screens/`](src/screens/) | Home and slot selection |
+| [`src/components/`](src/components/) | Calendar modal, slot cards and the schedule view |
+| [`src/features/`](src/features/) | The schedule slice |
+| [`src/store/`](src/store/) | Store setup with redux-persist |
+
+## Licence
+
+[MIT](LICENSE).
