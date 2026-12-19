@@ -1,4 +1,4 @@
-<h1 align="center">ReactNative_Match_Scheduler</h1>
+<h1 align="center">React_Native_Match-Scheduler</h1>
 
 <p align="center">
   <b>Schedule fantasy matches by day and time slot.</b><br>
